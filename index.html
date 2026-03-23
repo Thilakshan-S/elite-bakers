@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elite Bakers And Fruits — Premium bakery and fresh fruits in Hatton, Sri Lanka. Open 24 hours. Cakes, pastries, breads and tropical fruits.">
+  <title>Elite Bakers And Fruits | Premium Bakery in Hatton, Sri Lanka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <div class="nav-logo-icon">🍰</div>
+        <div class="nav-logo-text">Elite <span>Bakers</span></div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="tel:+94512223350" class="nav-cta">Call Now</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.pexels.com/photos/1070946/pexels-photo-1070946.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&fit=crop" alt="Elite Bakers bakery display" fetchpriority="high" width="1920" height="1080">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">⭐ Rated 4.8 — Open 24 Hours</div>
+      <h1>Freshly Baked <span>With Love & Passion</span></h1>
+      <p class="hero-desc">Discover the finest cakes, pastries, breads, and fresh tropical fruits at Elite Bakers And Fruits — Hatton's most loved bakery.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn-primary">Explore Our Menu →</a>
+        <a href="tel:+94512223350" class="btn-secondary">📞 +94 51 222 3350</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <h3>4.8★</h3>
+          <p>Google Rating</p>
+        </div>
+        <div class="hero-stat">
+          <h3>24/7</h3>
+          <p>Always Open</p>
+        </div>
+        <div class="hero-stat">
+          <h3>100+</h3>
+          <p>Happy Customers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img reveal">
+          <img src="https://images.pexels.com/photos/1855214/pexels-photo-1855214.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" alt="Elite Bakers interior" loading="lazy" width="800" height="600">
+          <div class="about-img-badge">🕐 Open 24 Hours</div>
+        </div>
+        <div class="about-text reveal">
+          <span class="section-label">Our Story</span>
+          <h2>Hatton's Favorite <span>Bakery & Fruit Shop</span></h2>
+          <p>Elite Bakers And Fruits has been serving the Hatton community with delicious, freshly baked goods and the finest selection of tropical fruits. Located on Hatton–Maskeliya–Dalhousie Road, we take pride in our commitment to quality and freshness.</p>
+          <p>From celebration cakes to everyday pastries, and from exotic tropical fruits to refreshing beverages — we're your one-stop destination, open around the clock to serve you.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <span class="about-feature-icon">🎂</span>
+              <span>Custom Cakes</span>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">🥐</span>
+              <span>Fresh Pastries</span>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">🍎</span>
+              <span>Tropical Fruits</span>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">🍞</span>
+              <span>Artisan Bread</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Our Specialties</span>
+        <h2 class="section-title">What We <span>Offer</span></h2>
+        <p class="section-desc">Explore our wide range of freshly baked treats and handpicked fruits, crafted with love and the finest ingredients.</p>
+      </div>
+
+      <div class="menu-tabs reveal">
+        <button class="menu-tab active" data-category="all">All Items</button>
+        <button class="menu-tab" data-category="cakes">Cakes</button>
+        <button class="menu-tab" data-category="pastries">Pastries</button>
+        <button class="menu-tab" data-category="fruits">Fruits</button>
+        <button class="menu-tab" data-category="bread">Bread</button>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card reveal" data-category="cakes">
+          <div class="menu-card-img">
+            <img src="https://images.pexels.com/photos/1721932/pexels-photo-1721932.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Celebration Cake" loading="lazy" width="600" height="400">
+            <span class="menu-card-badge">Popular</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Celebration Cakes</h3>
+            <p>Beautiful custom cakes for birthdays, weddings, and special occasions.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">From LKR 2,500</span>
+              <a href="tel:+94512223350" class="menu-card-btn">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="cakes">
+          <div class="menu-card-img">
+            <img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Chocolate Cake" loading="lazy" width="600" height="400">
+          </div>
+          <div class="menu-card-body">
+            <h3>Chocolate Delight</h3>
+            <p>Rich, decadent chocolate cake with layers of smooth ganache frosting.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">From LKR 1,800</span>
+              <a href="tel:+94512223350" class="menu-card-btn">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="pastries">
+          <div class="menu-card-img">
+            <img src="https://images.pexels.com/photos/2135/food-france-morning-breakfast.jpg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Croissants" loading="lazy" width="600" height="400">
+            <span class="menu-card-badge">Fresh Daily</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Butter Croissants</h3>
+            <p>Flaky, golden croissants baked fresh every morning with imported butter.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">LKR 350</span>
+              <a href="tel:+94512223350" class="menu-card-btn">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="pastries">
+          <div class="menu-card-img">
+            <img src="https://images.pexels.com/photos/1998634/pexels-photo-1998634.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Cupcakes" loading="lazy" width="600" height="400">
+          </div>
+          <div class="menu-card-body">
+            <h3>Gourmet Cupcakes</h3>
+            <p>Beautifully decorated cupcakes in a variety of flavors and designs.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">LKR 250</span>
+              <a href="tel:+94512223350" class="menu-card-btn">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="fruits">
+          <div class="menu-card-img">
+            <img src="https://images.pexels.com/photos/1132047/pexels-photo-1132047.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Fresh Fruits" loading="lazy" width="600" height="400">
+            <span class="menu-card-badge">Fresh</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Tropical Fruit Box</h3>
+            <p>Handpicked selection of the finest seasonal tropical fruits from Sri Lanka.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">From LKR 500</span>
+              <a href="tel:+94512223350" class="menu-card-btn">📞</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="bread">
+          <div class="menu-card-img">
+            <img src="https://images.pexels.com/photos/1775043/pexels-photo-1775043.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Artisan Bread" loading="lazy" width="600" height="400">
+          </div>
+          <div class="menu-card-body">
+            <h3>Artisan Bread</h3>
+            <p>Freshly baked artisan bread with a crispy crust and soft, fluffy interior.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">LKR 400</span>
+              <a href="tel:+94512223350" class="menu-card-btn">📞</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Gallery</span>
+        <h2 class="section-title">A Glimpse Inside <span>Our Store</span></h2>
+        <p class="section-desc">Take a look at our beautiful bakery and the amazing products we create with passion.</p>
+      </div>
+
+      <div class="gallery-grid reveal">
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/205961/pexels-photo-205961.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop" alt="Bakery display" loading="lazy" width="1200" height="800">
+          <div class="gallery-overlay"><span>Our Bakery Display</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/1070850/pexels-photo-1070850.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Wedding cake" loading="lazy" width="600" height="400">
+          <div class="gallery-overlay"><span>Wedding Cakes</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/1414234/pexels-photo-1414234.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Bread selection" loading="lazy" width="600" height="400">
+          <div class="gallery-overlay"><span>Fresh Bread</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/1028714/pexels-photo-1028714.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Fresh pastries" loading="lazy" width="600" height="400">
+          <div class="gallery-overlay"><span>Pastry Selection</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/1128678/pexels-photo-1128678.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Tropical fruits" loading="lazy" width="600" height="400">
+          <div class="gallery-overlay"><span>Fresh Fruits</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Testimonials</span>
+        <h2 class="section-title">What Our <span>Customers Say</span></h2>
+        <p class="section-desc">Don't just take our word for it — hear from our valued customers about their experience.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"It is the only one shop open whole day, Hatton town. You can buy goods like night too. The T Rex wafers was rich in dry texture."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">V</div>
+            <div class="testimonial-author-info">
+              <h4>Vinoo Muthali Naran</h4>
+              <p>Local Guide · 116 photos</p>
+            </div>
+          </div>
+          <span class="testimonial-quote">"</span>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The best bakery and sweets items can buy here. Great variety of cakes and pastries. Always fresh and tasty. Highly recommended!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">M</div>
+            <div class="testimonial-author-info">
+              <h4>Mohamed Faloom</h4>
+              <p>Verified Reviewer</p>
+            </div>
+          </div>
+          <span class="testimonial-quote">"</span>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Amazing bakery with the best selection in Hatton! Open 24 hours which is so convenient. The cakes are always fresh and beautifully decorated."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">S</div>
+            <div class="testimonial-author-info">
+              <h4>Sithara Perera</h4>
+              <p>Regular Customer</p>
+            </div>
+          </div>
+          <span class="testimonial-quote">"</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Visit Us or <span>Say Hello</span></h2>
+        <p class="section-desc">We'd love to hear from you! Visit our store or reach out for custom orders and inquiries.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="contact-info-cards">
+            <div class="contact-card">
+              <div class="contact-card-icon">📍</div>
+              <div>
+                <h4>Our Location</h4>
+                <p>Hatton – Maskeliya – Dalhousie Rd,<br>Hatton, Sri Lanka</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon">📞</div>
+              <div>
+                <h4>Phone Number</h4>
+                <p><a href="tel:+94512223350" style="color:var(--gold)">+94 51 222 3350</a></p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon">🕐</div>
+              <div>
+                <h4>Working Hours</h4>
+                <p>Open 24 Hours — Every Day</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon">⭐</div>
+              <div>
+                <h4>Google Rating</h4>
+                <p>4.8 out of 5 — Highly Rated</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.5!2d80.5985918!3d6.8891754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae39b0d9aec6fa9%3A0x5d50c005f70c7a83!2sElite%20Bakers%20And%20Fruits!5e0!3m2!1sen!2slk!4v1710000000000!5m2!1sen!2slk" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Elite Bakers And Fruits location"></iframe>
+          </div>
+        </div>
+
+        <div class="contact-form reveal">
+          <h3>Send Us a Message</h3>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+94 XX XXX XXXX">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com">
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" placeholder="Tell us about your order or inquiry..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit">Send Message →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <div class="nav-logo-icon">🍰</div>
+            <div class="nav-logo-text">Elite <span>Bakers</span></div>
+          </a>
+          <p>Hatton's most loved bakery and fruit shop. Serving the freshest baked goods and tropical fruits to our community, 24 hours a day.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="https://wa.me/94512223350" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Our Products</h4>
+          <ul class="footer-links">
+            <li><a href="#menu">Celebration Cakes</a></li>
+            <li><a href="#menu">Pastries & Snacks</a></li>
+            <li><a href="#menu">Fresh Fruits</a></li>
+            <li><a href="#menu">Artisan Bread</a></li>
+            <li><a href="#menu">Beverages</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Opening Hours</h4>
+          <ul class="footer-hours">
+            <li><span>Monday – Friday</span><span>24 Hours</span></li>
+            <li><span>Saturday</span><span>24 Hours</span></li>
+            <li><span>Sunday</span><span>24 Hours</span></li>
+            <li><span>Public Holidays</span><span>24 Hours</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Elite Bakers And Fruits. All Rights Reserved. | Hatton, Sri Lanka</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP BUTTON ===== -->
+  <a href="https://wa.me/94512223350" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5 1.128 6.744 3.046 9.378L1.054 31.29l6.118-1.958A15.9 15.9 0 0016.004 32C24.826 32 32 24.822 32 16S24.826 0 16.004 0zm9.31 22.604c-.39 1.1-1.932 2.014-3.18 2.28-.854.18-1.968.324-5.72-1.228-4.804-1.986-7.9-6.858-8.14-7.176-.23-.318-1.932-2.572-1.932-4.904s1.222-3.478 1.656-3.956c.434-.478.948-.598 1.264-.598.316 0 .632.002.908.016.292.016.682-.11 1.068.814.39.938 1.332 3.27 1.448 3.506.118.238.196.514.04.83-.158.316-.236.514-.474.79-.236.278-.498.62-.712.832-.236.236-.484.49-.208.962.278.474 1.232 2.032 2.646 3.292 1.818 1.622 3.35 2.124 3.826 2.362.474.236.752.198 1.03-.12.278-.316 1.186-1.382 1.504-1.86.316-.474.634-.394 1.068-.236.434.158 2.764 1.304 3.238 1.542.474.236.79.356.908.554.118.198.118 1.146-.272 2.248z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
